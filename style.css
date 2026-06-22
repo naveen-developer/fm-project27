@@ -1,0 +1,263 @@
+:root {
+    --cyan: #66E2DC;
+    --orange: #FA7453;
+    --yellow: #FFB964;
+    --white: #FCFAF9;
+    --slate: #191826;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box
+}
+
+body {
+    font-family: "IBM Plex Sans", sans-serif;
+
+}
+
+.container {
+    padding-inline: 20px;
+}
+
+button {
+    font-family: inherit;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+header {
+    padding-block-start: 4rem;
+    position: relative;
+}
+
+header::before {
+    content: '';
+    position: absolute;
+    top: -200px;
+    right: -20px;
+    z-index: 31;
+    height: 100vh;
+    width: 100%;
+    background-image: url(./assets/bg-main-mobile.png);
+}
+
+.hero p {
+    margin-block: 2rem;
+}
+
+section {
+    margin-block: 3rem;
+}
+
+h1 {
+    font-size: 2.8rem;
+    line-height: 1;
+}
+
+.premium-phone {
+    text-align: center;
+}
+
+
+.bg-pattern {
+    height: 80%;
+    background-color: gray;
+}
+
+.premium {
+    background-color: var(--slate);
+    margin-top: 200px;
+}
+
+.premium-phone {
+    text-align: center;
+    position: relative;
+}
+
+.bg-mobile {
+    background-image: url(./assets/illustration-app.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 470px;
+    min-width: 230px;
+    position: absolute;
+    z-index: 2;
+    top: -80px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.premium-card {
+    background-color: var(--orange);
+    padding: 4rem 2rem;
+}
+
+.premium-card h2 {
+    font-size: 2rem;
+}
+
+.premium-card p {
+    font-size: 1.4rem;
+}
+
+.price {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+}
+
+.price strong {
+    font-size: 4.2rem;
+}
+
+.price span img {
+    position: relative;
+    top: 2px;
+}
+
+.btn-ios {
+    background: var(--slate);
+    color: var(--white);
+    display: block;
+    padding: 1rem;
+    text-align: center;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.2rem;
+    margin-block: 1rem;
+    transition: background 0.2s ease;
+}
+
+.btn-android {
+    margin-block: 1rem;
+    color: var(--slate);
+    background: var(--white);
+    display: block;
+    padding: 1rem;
+    text-align: center;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.2rem;
+    transition: background 0.2s ease;
+}
+
+.social-links {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    padding-block-start: 1rem;
+    padding-block-end: 4rem;
+}
+
+footer {
+    font-size: 1.4rem;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.footer-content a {
+    color: var(--slate);
+    font-weight: bold;
+}
+
+.btn-ios:hover,
+.btn-ios:focus {
+    background-color: var(--cyan);
+}
+
+.btn-android:hover,
+.btn-android:focus {
+    background-color: var(--yellow);
+}
+
+.btn-ios:focus,
+.btn-android:focus {
+    outline: 2px solid rgb(53, 131, 210);
+    outline-offset: 2px;
+}
+
+.social-links a:hover svg path,
+.social-links a:focus svg path {
+    fill: var(--orange);
+}
+
+@media screen and (min-width:768px) {
+    .container {
+        padding-inline: 5rem;
+    }
+
+    header::after {
+        content: '';
+        position: absolute;
+        top: 0;
+        right: 0;
+        height: 500px;
+        width: 310px;
+        background-position: 50px -50px;
+        background-repeat: no-repeat;
+        background-image: url(./assets/bg-pattern-1.svg);
+    }
+
+    .hero {
+        max-width: 460px;
+    }
+
+    .premium-phone {
+        text-align: left;
+    }
+
+    .premium {
+        position: relative;
+    }
+
+    .premium-card {
+        background-color: var(--orange);
+        padding: 2.5rem 2rem;
+        border-radius: 10px;
+        position: absolute;
+        top: 15%;
+        right: 5%;
+        max-width: 370px;
+    }
+
+    .bg-mobile {
+        left: 5%;
+        transform: unset;
+    }
+
+    footer {
+        margin-top: 20rem;
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .footer-content {
+        flex-basis: 480px;
+        padding-right: 2rem;
+    }
+}
+
+@media screen and (min-width:1024px) {
+    .premium-phone {
+        text-align: center;
+    }
+
+    .hero {
+        max-width: 600px;
+    }
+
+    .footer-content {
+        flex: 1;
+        padding-right: 2rem;
+    }
+}
